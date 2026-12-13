@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMPony</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMPony</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryPonyM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryPonyM</module>
+        <!--
+        <module>../../../../working_thirdpartypony/security/BouncyCastleDESJavaLibraryPonyM</module>
+        <module>../../../../working_thirdpartypony/communication/XmlRpc/XmlRpcJavaLibraryPonyM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryPonyM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryPonyM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryPonyM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryPonyM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryPonyM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryPonyM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryPonyM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryPonyM</module>
+
+        <module>../../DebugJavaLibraryPonyM</module>             
+        <module>../../ResourceLibraryPonyM</module>
+        <module>../../ResourceJ2MEJavaLibraryPonyM</module>
+        <!--<module>../../AndroidResourceLibraryPonyM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryPonyM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryPonyM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryPonyM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryPonyM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryPonyM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryPonyM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryPonyM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryPonyM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryPonyM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryPonyM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryPonyM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryPonyM</module>
+
+        <module>../../games/GameInputLibraryPonyM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryPonyM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryPonyM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryPonyM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryPonyM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryPonyM</module>   
+        <module>../../games/GameConfigurationJavaLibraryPonyM</module>
+
+        <module>../../games/GameIntermissionLibraryPonyM</module>
+
+        <module>../../GroupLibraryPonyM</module>
+
+        <module>../../input/NoSensorJavaLibraryPonyM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryPonyM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryPonyM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryPonyM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryPonyM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryPonyM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryPonyM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryPonyM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryPonyM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryPonyM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryPonyM</module>
+        <module>../../input/MotionGestureJavaLibraryPonyM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryPonyM</module>
+
+        <module>../../games/GameInputPersistanceLibraryPonyM</module>
+        <module>../../games/GameInputNoPersistanceLibraryPonyM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryPonyM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryPonyM</module>
+        <module>../../input/NoGyroSensorJavaLibraryPonyM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryPonyM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryPonyM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryPonyM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryPonyM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryPonyM</module>
+        <module>../../media/sound/SoundJ2MELibraryPonyM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryPonyM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryPonyM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryPonyM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryPonyM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryPonyM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryPonyM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryPonyM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryPonyM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryPonyM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryPonyM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryPonyM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryPonyM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryPonyM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryPonyM</module>
+        <module>../../games/GameResourceJavaLibraryPonyM</module>
+        <module>../../games/GameSoundsJavaLibraryPonyM</module>
+
+        <module>../../input/TouchInputLibraryPonyP</module>
+
+        <module>../../media/MediaDataPonyM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryPonyM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryPonyM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryPonyM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryPonyM</module>
+
+        <module>../../FullScreenNoneJavaLibraryPonyM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryPonyM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryPonyM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryPonyM</module>
+
+        <module>../../lib/TrigJ2MELibraryPonyM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryPonyM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryPonyM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryPonyM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryPonyM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryPonyM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryPonyM</module>
+
+        <module>../GameNotificationJavaLibraryPonyM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryPonyM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryPonyM</module>
+        <module>../SWTJavaLibraryPonyM</module>
+        <module>../GameJ2MELibraryPonyM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOPonyM</module>
+        -->
+    
+    </modules>
+
+</project>
+

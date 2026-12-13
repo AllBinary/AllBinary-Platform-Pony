@@ -1,0 +1,78 @@
+// Generated Code Do Not Modify
+
+//@class JcInventoryViewFactory class Jzjczinventoryzviewzfactory
+//@t c"jclass"(a"JcInventoryViewFactory"a"JObject"[][][]a"views.admin.inventory.listings"a"class")
+//@t c"jmethod"(a"JcInventoryViewFactory"a"s"a"jclinit"[][a"nop"])
+//@t c"jmethod"(a"JcInventoryViewFactory"a"s"a"jnew"[][c"ret"(c"alloc"(a"JcInventoryViewFactory"a"jinit_JcInventoryViewFactory"[]a"false"))])
+//@t c"jmethod"(a"JcInventoryViewFactory"a"i"a"jinit_JcInventoryViewFactory"[][a"nop"c"do"(c"nv"(a"this"a"JObject"a"jinit_JObject"[]))])
+//@t c"jmethod"(a"JcInventoryViewFactory"a"s"a"jm_getInstance"[a"l_searchRequest"][a"nop"c"local"(a"l_logUtil"c"scall"(a"JcLogUtil"a"jm_getInstance"[]))c"try"([c"ret"(c"new"(a"JcInventorySearch"[a"l_searchRequest"]))][c"c"([a"JcException"]a"l_e"[c"if"(c"send"(c"sf"(a"JcLogConfigTypes"a"LOGGING")a"jm_contains"[c"fld"(c"scall"(a"JcLogConfigTypeFactory"a"jm_getInstance"[])a"f_TAGHELPERFACTORYERROR")])[c"local"(a"l_commonStrings"c"scall"(a"JcCommonStrings"a"jm_getInstance"[]))c"do"(c"send"(a"l_logUtil"a"jm_put"[c"fld"(a"l_commonStrings"a"f_EXCEPTION")s"InventoryViewFactory"s"getInstance(SearchRequest)"a"l_e"]))][])c"ret"(a"null")])]a"none")])
+//@sel 0xjinit_0_jc_inventory_view_factory jinit_JcInventoryViewFactory 0
+//@ms s0xjclinit jclinit/0
+//@ms s0xjnew jnew/0
+//@ms s1xjm_0get_instance jm_getInstance/1
+//@mi i0xjinit_0_jc_inventory_view_factory jinit_JcInventoryViewFactory/0
+primitive Jzjczinventoryzviewzfactory is JKlass
+  fun jd(c: JC): JDesc ? => c.dn("JcInventoryViewFactory")?
+  fun has(d: JDesc box, s: U32): Bool =>
+    match s
+    | JSel.n0xjinit_0_jc_inventory_view_factory() => true
+    else false end
+  fun disp(c: JC, d: JDesc, s: U32, t: JV, a: Array[JV]): JV ? =>
+    match s
+    | JSel.n0xjinit_0_jc_inventory_view_factory() => i0xjinit_0_jc_inventory_view_factory(c, t)?
+    else JR.nomethod(c, t, s)? end
+  fun clinit(c: JC, d: JDesc): JV ? => s0xjclinit(c)?
+  fun scall(c: JC, d: JDesc, m: String, a: Array[JV]): JV ? =>
+    match m
+    | "jclinit/0" => s0xjclinit(c)?
+    | "jnew/0" => s0xjnew(c)?
+    | "jm_getInstance/1" => s1xjm_0get_instance(c, a(0)?)?
+    else JR.nostatic(c, d, m)? end
+  fun icall(c: JC, d: JDesc, m: String, t: JV, a: Array[JV]): JV ? =>
+    match m
+    | "jinit_JcInventoryViewFactory/0" => i0xjinit_0_jc_inventory_view_factory(c, t)?
+    else JR.nostatic(c, d, m)? end
+  fun newi(c: JC, d: JDesc): JV ? => s0xjnew(c)?
+  fun s0xjclinit(c: JC): JV ? =>
+    c.chk()?
+    let jcd = jd(c)?
+    if not jcd.ci then
+      jcd.ci = true
+      None
+    end
+    c.n
+  fun s0xjnew(c: JC): JV ? =>
+    c.chk()?
+    s0xjclinit(c)?
+    if true then return (Jzjczinventoryzviewzfactory.s0xjclinit(c)?; let jo1 = JR.alloc(c, Jzjczinventoryzviewzfactory.jd(c)?, false)?; Jzjczinventoryzviewzfactory.i0xjinit_0_jc_inventory_view_factory(c, jo1)?; jo1) end
+    c.n
+  fun i0xjinit_0_jc_inventory_view_factory(c: JC, jt: JV): JV ? =>
+    c.chk()?
+    Jzjzobject.i0xjinit_0_j_object(c, jt)?
+    c.n
+  fun s1xjm_0get_instance(c: JC, a1: JV): JV ? =>
+    c.chk()?
+    var vl_0search_request: JV = a1
+    var vl_0log_util: JV = c.n
+    var vl_0e: JV = c.n
+    var vl_0common_strings: JV = c.n
+    s0xjclinit(c)?
+    vl_0log_util = Jzjczlogzutil.s0xjm_0get_instance(c)?
+    try
+      c.chk()?
+      if true then return Jzjczinventoryzsearch.s1xjnew(c, vl_0search_request)? end
+    else
+      let jex1 = c.caught()?
+      if JR.catchmatch(c, jex1, "JcException")? then
+        vl_0e = jex1
+        if JR.tb(c, JSel.z1xjm_0contains(c, JR.sget(c, Jzjczlogzconfigztypes.jd(c)?, Jzjczlogzconfigztypes.fx_l_o_g_g_i_n_g(), true)?, JR.getf(c, Jzjczlogzconfigztypezfactory.s0xjm_0get_instance(c)?, JFld.ff_0_t_a_g_h_e_l_p_e_r_f_a_c_t_o_r_y_e_r_r_o_r())?)?)? then
+          vl_0common_strings = Jzjczcommonzstrings.s0xjm_0get_instance(c)?
+          JSel.z4xjm_0put(c, vl_0log_util, JR.getf(c, vl_0common_strings, JFld.ff_0_e_x_c_e_p_t_i_o_n())?, JS.s("InventoryViewFactory"), JS.s("getInstance(SearchRequest)"), vl_0e)?
+        end
+        if true then return c.n end
+      else
+        JR.rethrow(c, jex1)?
+      end
+    end
+    c.n
+

@@ -1,0 +1,215 @@
+// Generated Code Do Not Modify
+
+//@class JcApplicationConfiguration class Jzjczapplicationzconfiguration
+//@t c"jclass"(a"JcApplicationConfiguration"a"JObject"[][c"="(a"f_logUtil"a"null")c"="(a"f_fullscreen"a"false")c"="(a"f_showTitleBar"a"false")c"="(a"f_progressBarView"a"false")][c"="(a"instance"a"null")]a"org.allbinary.configuration"a"class")
+//@t c"jmethod"(a"JcApplicationConfiguration"a"s"a"jclinit"[][a"nop"c"set"(c"sf"(a"JcApplicationConfiguration"a"instance")c"fld"(c"scall"(a"JcNullUtil"a"jm_getInstance"[])a"f_NULL_OBJECT"))])
+//@t c"jmethod"(a"JcApplicationConfiguration"a"s"a"jm_getInstance"[][a"nop"c"if"(c"eq"(c"sf"(a"JcApplicationConfiguration"a"instance")c"fld"(c"scall"(a"JcNullUtil"a"jm_getInstance"[])a"f_NULL_OBJECT"))[c"set"(c"sf"(a"JcApplicationConfiguration"a"instance")c"new"(a"JcApplicationConfiguration"[]))][])c"ret"(c"sf"(a"JcApplicationConfiguration"a"instance"))])
+//@t c"jmethod"(a"JcApplicationConfiguration"a"s"a"jnew"[][c"ret"(c"alloc"(a"JcApplicationConfiguration"a"jinit_JcApplicationConfiguration"[]a"false"))])
+//@t c"jmethod"(a"JcApplicationConfiguration"a"i"a"jinit_JcApplicationConfiguration"[][a"nop"c"do"(c"nv"(a"this"a"JObject"a"jinit_JObject"[]))c"set"(c"fld"(a"this"a"f_logUtil")c"scall"(a"JcLogUtil"a"jm_getInstance"[]))c"set"(c"fld"(a"this"a"f_fullscreen")a"true")c"set"(c"fld"(a"this"a"f_showTitleBar")a"false")c"set"(c"fld"(a"this"a"f_progressBarView")a"false")c"try"([c"do"(c"send"(a"this"a"jm_read"[]))][c"c"([a"JcException"]a"l_e"[c"local"(a"l_commonStrings"c"scall"(a"JcCommonStrings"a"jm_getInstance"[]))c"do"(c"send"(c"fld"(a"this"a"f_logUtil")a"jm_put"[c"fld"(a"l_commonStrings"a"f_EXCEPTION")a"this"c"fld"(a"l_commonStrings"a"f_CONSTRUCTOR")a"l_e"]))])]a"none")])
+//@t c"jmethod"(a"JcApplicationConfiguration"a"i"a"jm_read"[][a"nop"c"do"(c"send"(a"this"a"jm_setFullscreen"[a"true"]))c"do"(c"send"(a"this"a"jm_setProgressBarView"[a"false"]))c"do"(c"send"(a"this"a"jm_setShowTitleBar"[a"false"]))c"do"(c"send"(c"fld"(a"this"a"f_logUtil")a"jm_putF"[c"cat"(c"str"(s"Read Configuration: ")c"str"(c"send"(a"this"a"jm_toString"[])))a"this"s"read"]))])
+//@t c"jmethod"(a"JcApplicationConfiguration"a"i"a"jm_write"[][a"nop"])
+//@t c"jmethod"(a"JcApplicationConfiguration"a"i"a"jm_update"[a"l_gameFeature"][a"nop"c"if"(c"eq"(a"l_gameFeature"c"fld"(c"scall"(a"JcMainFeatureFactory"a"jm_getInstance"[])a"f_FULL_SCREEN"))[c"local"(a"l_features"c"scall"(a"JcFeatures"a"jm_getInstance"[]))c"if"(c"send"(a"l_features"a"jm_isFeature"[a"l_gameFeature"])[c"if"(c"not"(c"send"(a"this"a"jm_isFullscreen"[]))[c"do"(c"send"(a"this"a"jm_setFullscreen"[a"true"]))c"do"(c"send"(a"this"a"jm_write"[]))][])][c"if"(c"send"(a"this"a"jm_isFullscreen"[])[c"do"(c"send"(a"this"a"jm_setFullscreen"[a"false"]))c"do"(c"send"(a"this"a"jm_write"[]))][])])][])])
+//@t c"jmethod"(a"JcApplicationConfiguration"a"i"a"jm_setFullscreen"[a"l_fullscreen"][a"nop"c"set"(c"fld"(a"this"a"f_fullscreen")a"l_fullscreen")])
+//@t c"jmethod"(a"JcApplicationConfiguration"a"i"a"jm_isFullscreen"[][a"nop"c"ret"(c"fld"(a"this"a"f_fullscreen"))])
+//@t c"jmethod"(a"JcApplicationConfiguration"a"i"a"jm_setShowTitleBar"[a"l_showTitleBar"][a"nop"c"set"(c"fld"(a"this"a"f_showTitleBar")a"l_showTitleBar")])
+//@t c"jmethod"(a"JcApplicationConfiguration"a"i"a"jm_isShowTitleBar"[][a"nop"c"ret"(c"fld"(a"this"a"f_showTitleBar"))])
+//@t c"jmethod"(a"JcApplicationConfiguration"a"i"a"jm_setProgressBarView"[a"l_progressBarView"][a"nop"c"set"(c"fld"(a"this"a"f_progressBarView")a"l_progressBarView")])
+//@t c"jmethod"(a"JcApplicationConfiguration"a"i"a"jm_isProgressBarView"[][a"nop"c"ret"(c"fld"(a"this"a"f_progressBarView"))])
+//@t c"jmethod"(a"JcApplicationConfiguration"a"i"a"jm_toString"[][a"nop"c"local"(a"l_stringBuffer"c"new"(a"JcStringMaker"[]))c"do"(c"send"(a"l_stringBuffer"a"jm_append"[s"isFullscreen: "]))c"do"(c"send"(a"l_stringBuffer"a"jm_appendboolean"[c"send"(a"this"a"jm_isFullscreen"[])]))c"do"(c"send"(a"l_stringBuffer"a"jm_append"[s" isProgressBarView: "]))c"do"(c"send"(a"l_stringBuffer"a"jm_appendboolean"[c"send"(a"this"a"jm_isProgressBarView"[])]))c"do"(c"send"(a"l_stringBuffer"a"jm_append"[s" isShowTitleBar: "]))c"do"(c"send"(a"l_stringBuffer"a"jm_appendboolean"[c"send"(a"this"a"jm_isShowTitleBar"[])]))c"ret"(c"send"(a"l_stringBuffer"a"jm_toString"[]))])
+//@sel 0xjinit_0_jc_application_configuration jinit_JcApplicationConfiguration 0
+//@sel 0xjm_0read jm_read 0
+//@sel 0xjm_0write jm_write 0
+//@sel 1xjm_0update jm_update 1
+//@sel 1xjm_0set_fullscreen jm_setFullscreen 1
+//@sel 0xjm_0is_fullscreen jm_isFullscreen 0
+//@sel 1xjm_0set_show_title_bar jm_setShowTitleBar 1
+//@sel 0xjm_0is_show_title_bar jm_isShowTitleBar 0
+//@sel 1xjm_0set_progress_bar_view jm_setProgressBarView 1
+//@sel 0xjm_0is_progress_bar_view jm_isProgressBarView 0
+//@sel 0xjm_0to_string jm_toString 0
+//@fld f_0log_util f_logUtil
+//@fld f_0fullscreen f_fullscreen
+//@fld f_0show_title_bar f_showTitleBar
+//@fld f_0progress_bar_view f_progressBarView
+//@ms s0xjclinit jclinit/0
+//@ms s0xjm_0get_instance jm_getInstance/0
+//@ms s0xjnew jnew/0
+//@mi i0xjinit_0_jc_application_configuration jinit_JcApplicationConfiguration/0
+//@mi i0xjm_0read jm_read/0
+//@mi i0xjm_0write jm_write/0
+//@mi i1xjm_0update jm_update/1
+//@mi i1xjm_0set_fullscreen jm_setFullscreen/1
+//@mi i0xjm_0is_fullscreen jm_isFullscreen/0
+//@mi i1xjm_0set_show_title_bar jm_setShowTitleBar/1
+//@mi i0xjm_0is_show_title_bar jm_isShowTitleBar/0
+//@mi i1xjm_0set_progress_bar_view jm_setProgressBarView/1
+//@mi i0xjm_0is_progress_bar_view jm_isProgressBarView/0
+//@mi i0xjm_0to_string jm_toString/0
+//@sf fxinstance 0
+primitive Jzjczapplicationzconfiguration is JKlass
+  fun jd(c: JC): JDesc ? => c.dn("JcApplicationConfiguration")?
+  fun fxinstance(): USize => 0
+  fun has(d: JDesc box, s: U32): Bool =>
+    match s
+    | JSel.n0xjinit_0_jc_application_configuration() => true
+    | JSel.n0xjm_0read() => true
+    | JSel.n0xjm_0write() => true
+    | JSel.n1xjm_0update() => true
+    | JSel.n1xjm_0set_fullscreen() => true
+    | JSel.n0xjm_0is_fullscreen() => true
+    | JSel.n1xjm_0set_show_title_bar() => true
+    | JSel.n0xjm_0is_show_title_bar() => true
+    | JSel.n1xjm_0set_progress_bar_view() => true
+    | JSel.n0xjm_0is_progress_bar_view() => true
+    | JSel.n0xjm_0to_string() => true
+    else false end
+  fun disp(c: JC, d: JDesc, s: U32, t: JV, a: Array[JV]): JV ? =>
+    match s
+    | JSel.n0xjinit_0_jc_application_configuration() => i0xjinit_0_jc_application_configuration(c, t)?
+    | JSel.n0xjm_0read() => i0xjm_0read(c, t)?
+    | JSel.n0xjm_0write() => i0xjm_0write(c, t)?
+    | JSel.n1xjm_0update() => i1xjm_0update(c, t, a(0)?)?
+    | JSel.n1xjm_0set_fullscreen() => i1xjm_0set_fullscreen(c, t, a(0)?)?
+    | JSel.n0xjm_0is_fullscreen() => i0xjm_0is_fullscreen(c, t)?
+    | JSel.n1xjm_0set_show_title_bar() => i1xjm_0set_show_title_bar(c, t, a(0)?)?
+    | JSel.n0xjm_0is_show_title_bar() => i0xjm_0is_show_title_bar(c, t)?
+    | JSel.n1xjm_0set_progress_bar_view() => i1xjm_0set_progress_bar_view(c, t, a(0)?)?
+    | JSel.n0xjm_0is_progress_bar_view() => i0xjm_0is_progress_bar_view(c, t)?
+    | JSel.n0xjm_0to_string() => i0xjm_0to_string(c, t)?
+    else JR.nomethod(c, t, s)? end
+  fun clinit(c: JC, d: JDesc): JV ? => s0xjclinit(c)?
+  fun scall(c: JC, d: JDesc, m: String, a: Array[JV]): JV ? =>
+    match m
+    | "jclinit/0" => s0xjclinit(c)?
+    | "jm_getInstance/0" => s0xjm_0get_instance(c)?
+    | "jnew/0" => s0xjnew(c)?
+    else JR.nostatic(c, d, m)? end
+  fun icall(c: JC, d: JDesc, m: String, t: JV, a: Array[JV]): JV ? =>
+    match m
+    | "jinit_JcApplicationConfiguration/0" => i0xjinit_0_jc_application_configuration(c, t)?
+    | "jm_read/0" => i0xjm_0read(c, t)?
+    | "jm_write/0" => i0xjm_0write(c, t)?
+    | "jm_update/1" => i1xjm_0update(c, t, a(0)?)?
+    | "jm_setFullscreen/1" => i1xjm_0set_fullscreen(c, t, a(0)?)?
+    | "jm_isFullscreen/0" => i0xjm_0is_fullscreen(c, t)?
+    | "jm_setShowTitleBar/1" => i1xjm_0set_show_title_bar(c, t, a(0)?)?
+    | "jm_isShowTitleBar/0" => i0xjm_0is_show_title_bar(c, t)?
+    | "jm_setProgressBarView/1" => i1xjm_0set_progress_bar_view(c, t, a(0)?)?
+    | "jm_isProgressBarView/0" => i0xjm_0is_progress_bar_view(c, t)?
+    | "jm_toString/0" => i0xjm_0to_string(c, t)?
+    else JR.nostatic(c, d, m)? end
+  fun newi(c: JC, d: JDesc): JV ? => s0xjnew(c)?
+  fun s0xjclinit(c: JC): JV ? =>
+    c.chk()?
+    let jcd = jd(c)?
+    if not jcd.ci then
+      jcd.ci = true
+      JR.sput(c, jd(c)?, fxinstance(), false, JR.getf(c, Jzjcznullzutil.s0xjm_0get_instance(c)?, JFld.ff_0_n_u_l_l_0_o_b_j_e_c_t())?)?
+      None
+    end
+    c.n
+  fun s0xjm_0get_instance(c: JC): JV ? =>
+    c.chk()?
+    s0xjclinit(c)?
+    if JR.jeq(c, JR.sget(c, jd(c)?, fxinstance(), false)?, JR.getf(c, Jzjcznullzutil.s0xjm_0get_instance(c)?, JFld.ff_0_n_u_l_l_0_o_b_j_e_c_t())?)? then
+      JR.sput(c, jd(c)?, fxinstance(), false, Jzjczapplicationzconfiguration.s0xjnew(c)?)?
+    end
+    if true then return JR.sget(c, jd(c)?, fxinstance(), false)? end
+    c.n
+  fun s0xjnew(c: JC): JV ? =>
+    c.chk()?
+    s0xjclinit(c)?
+    if true then return (Jzjczapplicationzconfiguration.s0xjclinit(c)?; let jo1 = JR.alloc(c, Jzjczapplicationzconfiguration.jd(c)?, false)?; Jzjczapplicationzconfiguration.i0xjinit_0_jc_application_configuration(c, jo1)?; jo1) end
+    c.n
+  fun i0xjinit_0_jc_application_configuration(c: JC, jt: JV): JV ? =>
+    c.chk()?
+    var vl_0e: JV = c.n
+    var vl_0common_strings: JV = c.n
+    Jzjzobject.i0xjinit_0_j_object(c, jt)?
+    JR.setf(c, jt, JFld.ff_0log_util(), Jzjczlogzutil.s0xjm_0get_instance(c)?)?
+    JR.setf(c, jt, JFld.ff_0fullscreen(), JB(true))?
+    JR.setf(c, jt, JFld.ff_0show_title_bar(), JB(false))?
+    JR.setf(c, jt, JFld.ff_0progress_bar_view(), JB(false))?
+    try
+      c.chk()?
+      JSel.z0xjm_0read(c, jt)?
+    else
+      let jex1 = c.caught()?
+      if JR.catchmatch(c, jex1, "JcException")? then
+        vl_0e = jex1
+        vl_0common_strings = Jzjczcommonzstrings.s0xjm_0get_instance(c)?
+        JSel.z4xjm_0put(c, JR.getf(c, jt, JFld.ff_0log_util())?, JR.getf(c, vl_0common_strings, JFld.ff_0_e_x_c_e_p_t_i_o_n())?, jt, JR.getf(c, vl_0common_strings, JFld.ff_0_c_o_n_s_t_r_u_c_t_o_r())?, vl_0e)?
+      else
+        JR.rethrow(c, jex1)?
+      end
+    end
+    c.n
+  fun i0xjm_0read(c: JC, jt: JV): JV ? =>
+    c.chk()?
+    JSel.z1xjm_0set_fullscreen(c, jt, JB(true))?
+    JSel.z1xjm_0set_progress_bar_view(c, jt, JB(false))?
+    JSel.z1xjm_0set_show_title_bar(c, jt, JB(false))?
+    JSel.z3xjm_0put_f(c, JR.getf(c, jt, JFld.ff_0log_util())?, JR.cat(c, JR.str(c, JS.s("Read Configuration: "))?, JR.str(c, JSel.z0xjm_0to_string(c, jt)?)?)?, jt, JS.s("read"))?
+    c.n
+  fun i0xjm_0write(c: JC, jt: JV): JV ? =>
+    c.chk()?
+    c.n
+  fun i1xjm_0update(c: JC, jt: JV, a1: JV): JV ? =>
+    c.chk()?
+    var vl_0game_feature: JV = a1
+    var vl_0features: JV = c.n
+    if JR.jeq(c, vl_0game_feature, JR.getf(c, Jzjczmainzfeaturezfactory.s0xjm_0get_instance(c)?, JFld.ff_0_f_u_l_l_0_s_c_r_e_e_n())?)? then
+      vl_0features = Jzjczfeatures.s0xjm_0get_instance(c)?
+      if JR.tb(c, JSel.z1xjm_0is_feature(c, vl_0features, vl_0game_feature)?)? then
+        if (not JR.tb(c, JSel.z0xjm_0is_fullscreen(c, jt)?)?) then
+          JSel.z1xjm_0set_fullscreen(c, jt, JB(true))?
+          JSel.z0xjm_0write(c, jt)?
+        end
+      else
+        if JR.tb(c, JSel.z0xjm_0is_fullscreen(c, jt)?)? then
+          JSel.z1xjm_0set_fullscreen(c, jt, JB(false))?
+          JSel.z0xjm_0write(c, jt)?
+        end
+      end
+    end
+    c.n
+  fun i1xjm_0set_fullscreen(c: JC, jt: JV, a1: JV): JV ? =>
+    c.chk()?
+    var vl_0fullscreen: JV = a1
+    JR.setf(c, jt, JFld.ff_0fullscreen(), vl_0fullscreen)?
+    c.n
+  fun i0xjm_0is_fullscreen(c: JC, jt: JV): JV ? =>
+    c.chk()?
+    if true then return JR.getf(c, jt, JFld.ff_0fullscreen())? end
+    c.n
+  fun i1xjm_0set_show_title_bar(c: JC, jt: JV, a1: JV): JV ? =>
+    c.chk()?
+    var vl_0show_title_bar: JV = a1
+    JR.setf(c, jt, JFld.ff_0show_title_bar(), vl_0show_title_bar)?
+    c.n
+  fun i0xjm_0is_show_title_bar(c: JC, jt: JV): JV ? =>
+    c.chk()?
+    if true then return JR.getf(c, jt, JFld.ff_0show_title_bar())? end
+    c.n
+  fun i1xjm_0set_progress_bar_view(c: JC, jt: JV, a1: JV): JV ? =>
+    c.chk()?
+    var vl_0progress_bar_view: JV = a1
+    JR.setf(c, jt, JFld.ff_0progress_bar_view(), vl_0progress_bar_view)?
+    c.n
+  fun i0xjm_0is_progress_bar_view(c: JC, jt: JV): JV ? =>
+    c.chk()?
+    if true then return JR.getf(c, jt, JFld.ff_0progress_bar_view())? end
+    c.n
+  fun i0xjm_0to_string(c: JC, jt: JV): JV ? =>
+    c.chk()?
+    var vl_0string_buffer: JV = c.n
+    vl_0string_buffer = Jzjczstringzmaker.s0xjnew(c)?
+    JSel.z1xjm_0append(c, vl_0string_buffer, JS.s("isFullscreen: "))?
+    JSel.z1xjm_0appendboolean(c, vl_0string_buffer, JSel.z0xjm_0is_fullscreen(c, jt)?)?
+    JSel.z1xjm_0append(c, vl_0string_buffer, JS.s(" isProgressBarView: "))?
+    JSel.z1xjm_0appendboolean(c, vl_0string_buffer, JSel.z0xjm_0is_progress_bar_view(c, jt)?)?
+    JSel.z1xjm_0append(c, vl_0string_buffer, JS.s(" isShowTitleBar: "))?
+    JSel.z1xjm_0appendboolean(c, vl_0string_buffer, JSel.z0xjm_0is_show_title_bar(c, jt)?)?
+    if true then return JSel.z0xjm_0to_string(c, vl_0string_buffer)? end
+    c.n
+

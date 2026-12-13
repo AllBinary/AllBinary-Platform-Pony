@@ -1,0 +1,92 @@
+// Generated Code Do Not Modify
+
+//@class JcScrollOverAtHalfAI class Jzjczscrollzoverzatzhalfzazi
+//@t c"jclass"(a"JcScrollOverAtHalfAI"a"JcBasicAI"[][][]a"org.allbinary.game.ag.ai"a"class")
+//@t c"jmethod"(a"JcScrollOverAtHalfAI"a"s"a"jclinit"[][a"nop"c"do"(c"scall"(a"JcBasicAI"a"jclinit"[]))])
+//@t c"jmethod"(a"JcScrollOverAtHalfAI"a"s"a"jnew"[a"l_ownerLayerInterface"a"l_gameInput"][c"ret"(c"alloc"(a"JcScrollOverAtHalfAI"a"jinit_JcScrollOverAtHalfAI"[a"l_ownerLayerInterface"a"l_gameInput"]a"false"))])
+//@t c"jmethod"(a"JcScrollOverAtHalfAI"a"i"a"jinit_JcScrollOverAtHalfAI"[a"l_ownerLayerInterface"a"l_gameInput"][a"nop"c"do"(c"nv"(a"this"a"JcBasicAI"a"jinit_JcBasicAI"[a"l_ownerLayerInterface"a"l_gameInput"]))])
+//@t c"jmethod"(a"JcScrollOverAtHalfAI"a"i"a"jm_processAI"[a"l_allBinaryLayerManager"][a"nop"c"if"(c"any"([c"and"(c"ne"(a"l_allBinaryLayerManager"a"null")c"not"(c"inst"(a"l_allBinaryLayerManager"a"JcAllBinaryLayerManager")))])[c"ret"(c"sup"(a"this"a"JcBasicAI"a"jm_processAI"[a"l_allBinaryLayerManager"]))][])c"local"(a"l_ownerLayerInterface"c"send"(a"this"a"jm_getOwnerLayerInterface"[]))c"local"(a"l_x"c"send"(a"l_ownerLayerInterface"a"jm_getXP"[]))c"local"(a"l_y"c"send"(a"l_ownerLayerInterface"a"jm_getYP"[]))c"local"(a"l_halfWidth"c"send"(a"l_ownerLayerInterface"a"jm_getHalfWidth"[]))c"local"(a"l_halfHeight"c"send"(a"l_ownerLayerInterface"a"jm_getHalfHeight"[]))c"local"(a"l_displayInfo"c"scall"(a"JcDisplayInfoSingleton"a"jm_getInstance"[]))c"if"(c"cmp"(a"gt"a"l_x"c"bin"(a"i"a"sub"c"send"(a"l_displayInfo"a"jm_getLastWidth"[])a"l_halfWidth"))[c"do"(c"send"(a"l_ownerLayerInterface"a"jm_setPosition"[c"bin"(a"i"a"add"a"l_halfWidth"i1)a"l_y"c"send"(a"l_ownerLayerInterface"a"jm_getZP"[])]))][])c"if"(c"cmp"(a"gt"a"l_y"c"bin"(a"i"a"sub"c"send"(a"l_displayInfo"a"jm_getLastHeight"[])a"l_halfHeight"))[c"do"(c"send"(a"l_ownerLayerInterface"a"jm_setPosition"[a"l_x"c"bin"(a"i"a"add"a"l_halfHeight"i1)c"send"(a"l_ownerLayerInterface"a"jm_getZP"[])]))][])c"if"(c"cmp"(a"lt"a"l_x"c"neg"(a"i"a"l_halfWidth"))[c"do"(c"send"(a"l_ownerLayerInterface"a"jm_setPosition"[c"bin"(a"i"a"sub"c"send"(a"l_displayInfo"a"jm_getLastWidth"[])a"l_halfWidth")a"l_y"c"send"(a"l_ownerLayerInterface"a"jm_getZP"[])]))][])c"if"(c"cmp"(a"lt"a"l_y"c"neg"(a"i"a"l_halfHeight"))[c"do"(c"send"(a"l_ownerLayerInterface"a"jm_setPosition"[a"l_x"c"bin"(a"i"a"sub"c"send"(a"l_displayInfo"a"jm_getLastHeight"[])a"l_halfHeight")c"send"(a"l_ownerLayerInterface"a"jm_getZP"[])]))][])])
+//@sel 2xjinit_0_jc_scroll_over_at_half_a_i jinit_JcScrollOverAtHalfAI 2
+//@sel 1xjm_0process_a_i jm_processAI 1
+//@ms s0xjclinit jclinit/0
+//@ms s2xjnew jnew/2
+//@mi i2xjinit_0_jc_scroll_over_at_half_a_i jinit_JcScrollOverAtHalfAI/2
+//@mi i1xjm_0process_a_i jm_processAI/1
+primitive Jzjczscrollzoverzatzhalfzazi is JKlass
+  fun jd(c: JC): JDesc ? => c.dn("JcScrollOverAtHalfAI")?
+  fun has(d: JDesc box, s: U32): Bool =>
+    match s
+    | JSel.n2xjinit_0_jc_scroll_over_at_half_a_i() => true
+    | JSel.n1xjm_0process_a_i() => true
+    else false end
+  fun disp(c: JC, d: JDesc, s: U32, t: JV, a: Array[JV]): JV ? =>
+    match s
+    | JSel.n2xjinit_0_jc_scroll_over_at_half_a_i() => i2xjinit_0_jc_scroll_over_at_half_a_i(c, t, a(0)?, a(1)?)?
+    | JSel.n1xjm_0process_a_i() => i1xjm_0process_a_i(c, t, a(0)?)?
+    else JR.nomethod(c, t, s)? end
+  fun clinit(c: JC, d: JDesc): JV ? => s0xjclinit(c)?
+  fun scall(c: JC, d: JDesc, m: String, a: Array[JV]): JV ? =>
+    match m
+    | "jclinit/0" => s0xjclinit(c)?
+    | "jnew/2" => s2xjnew(c, a(0)?, a(1)?)?
+    else JR.nostatic(c, d, m)? end
+  fun icall(c: JC, d: JDesc, m: String, t: JV, a: Array[JV]): JV ? =>
+    match m
+    | "jinit_JcScrollOverAtHalfAI/2" => i2xjinit_0_jc_scroll_over_at_half_a_i(c, t, a(0)?, a(1)?)?
+    | "jm_processAI/1" => i1xjm_0process_a_i(c, t, a(0)?)?
+    else JR.nostatic(c, d, m)? end
+  fun newi(c: JC, d: JDesc): JV ? => JR.nonew(c)?
+  fun s0xjclinit(c: JC): JV ? =>
+    c.chk()?
+    let jcd = jd(c)?
+    if not jcd.ci then
+      jcd.ci = true
+      Jzjczbasiczazi.s0xjclinit(c)?
+      None
+    end
+    c.n
+  fun s2xjnew(c: JC, a1: JV, a2: JV): JV ? =>
+    c.chk()?
+    var vl_0owner_layer_interface: JV = a1
+    var vl_0game_input: JV = a2
+    s0xjclinit(c)?
+    if true then return (let jo1 = vl_0owner_layer_interface; let jo2 = vl_0game_input; Jzjczscrollzoverzatzhalfzazi.s0xjclinit(c)?; let jo3 = JR.alloc(c, Jzjczscrollzoverzatzhalfzazi.jd(c)?, false)?; Jzjczscrollzoverzatzhalfzazi.i2xjinit_0_jc_scroll_over_at_half_a_i(c, jo3, jo1, jo2)?; jo3) end
+    c.n
+  fun i2xjinit_0_jc_scroll_over_at_half_a_i(c: JC, jt: JV, a1: JV, a2: JV): JV ? =>
+    c.chk()?
+    var vl_0owner_layer_interface: JV = a1
+    var vl_0game_input: JV = a2
+    Jzjczbasiczazi.i2xjinit_0_jc_basic_a_i(c, jt, vl_0owner_layer_interface, vl_0game_input)?
+    c.n
+  fun i1xjm_0process_a_i(c: JC, jt: JV, a1: JV): JV ? =>
+    c.chk()?
+    var vl_0all_binary_layer_manager: JV = a1
+    var vl_0owner_layer_interface: JV = c.n
+    var vl_0x: JV = c.n
+    var vl_0y: JV = c.n
+    var vl_0half_width: JV = c.n
+    var vl_0half_height: JV = c.n
+    var vl_0display_info: JV = c.n
+    if ((not JR.jeq(c, vl_0all_binary_layer_manager, c.n)?) and (not JR.inst(c, vl_0all_binary_layer_manager, "JcAllBinaryLayerManager")?)) then
+      if true then return JR.supsend(c, jt, Jzjczbasiczazi.jd(c)?, JSel.n1xjm_0process_a_i(), [as JV: vl_0all_binary_layer_manager])? end
+    end
+    vl_0owner_layer_interface = JSel.z0xjm_0get_owner_layer_interface(c, jt)?
+    vl_0x = JSel.z0xjm_0get_x_p(c, vl_0owner_layer_interface)?
+    vl_0y = JSel.z0xjm_0get_y_p(c, vl_0owner_layer_interface)?
+    vl_0half_width = JSel.z0xjm_0get_half_width(c, vl_0owner_layer_interface)?
+    vl_0half_height = JSel.z0xjm_0get_half_height(c, vl_0owner_layer_interface)?
+    vl_0display_info = Jzjczdisplayzinfozsingleton.s0xjm_0get_instance(c)?
+    if JR.gt(c, vl_0x, JR.subi(c, JSel.z0xjm_0get_last_width(c, vl_0display_info)?, vl_0half_width)?)? then
+      JSel.z3xjm_0set_position(c, vl_0owner_layer_interface, JR.addi(c, vl_0half_width, JI(1))?, vl_0y, JSel.z0xjm_0get_z_p(c, vl_0owner_layer_interface)?)?
+    end
+    if JR.gt(c, vl_0y, JR.subi(c, JSel.z0xjm_0get_last_height(c, vl_0display_info)?, vl_0half_height)?)? then
+      JSel.z3xjm_0set_position(c, vl_0owner_layer_interface, vl_0x, JR.addi(c, vl_0half_height, JI(1))?, JSel.z0xjm_0get_z_p(c, vl_0owner_layer_interface)?)?
+    end
+    if JR.lt(c, vl_0x, JR.neg(c, vl_0half_width, 'i')?)? then
+      JSel.z3xjm_0set_position(c, vl_0owner_layer_interface, JR.subi(c, JSel.z0xjm_0get_last_width(c, vl_0display_info)?, vl_0half_width)?, vl_0y, JSel.z0xjm_0get_z_p(c, vl_0owner_layer_interface)?)?
+    end
+    if JR.lt(c, vl_0y, JR.neg(c, vl_0half_height, 'i')?)? then
+      JSel.z3xjm_0set_position(c, vl_0owner_layer_interface, vl_0x, JR.subi(c, JSel.z0xjm_0get_last_height(c, vl_0display_info)?, vl_0half_height)?, JSel.z0xjm_0get_z_p(c, vl_0owner_layer_interface)?)?
+    end
+    c.n
+

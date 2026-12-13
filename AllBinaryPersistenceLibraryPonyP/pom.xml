@@ -1,0 +1,59 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPersistenceLibraryPPony</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPersistenceLibraryPPony</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        
+        <!--
+        -->
+        <module>../allbinary_src/cache/AllBinaryCacheLibraryPonyM</module>
+        <module>../allbinary_src/PermutationsJavaLibraryPonyM</module>
+        <module>../allbinary_src/logic/BasePreloaderFileJavaLibraryPonyM</module>
+        <module>../allbinary_src/logic/data/file/FileJavaLibraryPonyM</module>
+        <module>../allbinary_src/logic/data/file/FileJ2SEJavaLibraryPonyM</module>
+        <!--<module>../allbinary_src/data/DataJavaLibraryPonyM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileUnamedJavaLibraryPonyM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileAdvancedJavaLibraryPonyM</module>-->
+        <!--<module>../allbinary_src/PreLoaderJavaLibraryPonyM</module>-->
+        <!--<module>../allbinary_src/FileInitInfoJavaLibraryPonyM</module>-->
+        <!--<module>../allbinary_src/PreLoaderFileJavaLibraryPonyM</module>-->
+        <!--<module>../allbinary_src/PreLoaderLicenseJavaLibraryPonyM</module>-->
+        <module>../j2me/PCResourceLibraryPonyM</module>
+        <module>../j2me/ProgressJ2MEJavaLibraryPonyM</module>
+        <module>../allbinary_src/licensing/ClientInfoBaseJavaLibraryPonyM</module>
+        <!--<module>../allbinary_src/licensing/RemoteXmlRpcJavaLibraryPonyM</module>-->
+        <!--<module>../allbinary_src/licensing/LicenseClientJavaLibraryPonyM</module>-->
+
+        <!--
+        <module>../allbinary_src/PreLoaderLicenseJavaLibraryPonyM</module>
+        -->
+    </modules>
+
+</project>
+

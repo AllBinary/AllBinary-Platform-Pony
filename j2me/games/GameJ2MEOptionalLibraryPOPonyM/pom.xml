@@ -1,0 +1,76 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>GameJ2MEOptionalLibraryPOMPony</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>GameJ2MEOptionalLibraryPOMPony</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+        
+        <!--<module>../../ProgressLazyJ2MEJavaLibraryPonyM</module>-->
+        <!--
+                <module>../../games/GameScoresBaseHTMLLibraryPonyM</module>
+                <module>../../games/GameScoresJ2MEJavaLibraryPonyM</module>
+                <module>../../../allbinary_src/licensing/RemoteXmlRpcJavaLibraryPonyM</module>
+                <module>../../games/GameScoresLocalLibraryPonyM</module>
+                <module>../../games/GameScoresRemoteAndLocalLibraryPonyM</module>
+        -->
+<!-- in GameJ2MELibraryPOM <module>../../media/graphics/ImageCacheJ2MEJavaLibraryPonyM</module>-->
+        <!--<module>../../media/graphics/ImageCacheLazyJ2MEJavaLibraryPonyM</module>-->
+        <!--        <module>../../media/graphics/ImageCacheOpenGLESJavaLibraryPonyM</module>-->
+        <module>../../media/graphics/LazyGameResourceNoneJavaLibraryPonyM</module>
+
+<!-- in GameJ2MELibraryPOM <module>../../../graphics/opengl/OpenGLNoneJavaLibraryPonyM</module>-->
+
+        <!--
+                <module>../../../graphics/opengl/OpenGLESJavaLibraryPonyM</module>
+        -->
+
+<!-- in GameJ2MELibraryPOM <module>../../input/JSEGyroSensorJavaLibraryPonyM</module>-->
+        <!--        
+                <module>../../ProgressJ2MEJavaLibraryPonyM</module>
+        -->
+        <!--        
+                //At some point the GameInput libraries were here
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../workpony/j2me/media/graphics/FormJMEJavaLibraryPonyM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../workpony/j2me/media/graphics/FormJSEJavaLibraryPonyM</module>
+        -->
+
+        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryPonyM</module>-->
+<!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryPonyM</module>-->
+        <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryPonyM</module>-->
+
+        <!--
+                <module>../../../../workpony/j2me/ScreenCaptureAndroidJavaLibraryPonyM</module>
+        -->
+    </modules>
+
+</project>
+

@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPPony</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPPony</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryPonyP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryPonyM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryPonyM</module>        
+
+        <module>../data/DataTableInterfacesPonyM</module>
+        
+        <module>../QueueJavaLibraryPonyM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryPonyM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryPonyM</module>
+
+        <module>../JavaUtilLibraryPonyM</module>
+        <module>../NullInitInfoJavaLibraryPonyM</module>        
+        <module>../InitInfoJavaLibraryPonyM</module>
+        <module>../PreLoaderHttpJavaLibraryPonyM</module>
+        
+        <module>../TagsBaseJavaLibraryPonyM</module>
+        <module>../CustomLoaderJavaLibraryPonyM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryPonyM</module>
+        <module>../logic/data/file/FileJavaLibraryPonyM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryPonyM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryPonyM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryPonyM</module>
+
+        <module>../VisualStyleJavaLibraryPonyM</module>
+
+        <module>../ConfigurationJavaLibraryPonyM</module>
+
+        <module>../VisualTransformBaseJavaLibraryPonyM</module>
+
+        <module>../CategoryBaseJavaLibraryPonyM</module>
+        <module>../CategoryJavaLibraryPonyM</module>
+
+        <module>../UserJavaLibraryPonyM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryPonyM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryPonyM</module>
+        <module>../PaymentGatewayJavaLibraryPonyM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryPonyM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryPonyM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryPonyM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryPonyM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryPonyM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryPonyM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryPonyM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryPonyM</module>
+        <module>../data/EntityVisualTransformJavaLibraryPonyM</module>
+        <module>../data/EntityUserJavaLibraryPonyM</module>
+        <module>../data/EntityWorkflowJavaLibraryPonyM</module>
+
+        <module>../SMTPConfigurationJavaLibraryPonyM</module>
+        <module>../SMTPBaseJavaLibraryPonyM</module>
+
+        <module>../VisualTransformJavaLibraryPonyM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryPonyM</module>
+        <module>../GatewayJavaLibraryPonyM</module>
+        
+        <module>../WorkflowBaseJavaLibraryPonyM</module>
+        <module>../WorkflowJavaLibraryPonyM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryPonyM</module>
+        <module>../BlisketPreVOJavaLibraryPonyM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryPonyM</module>
+
+        <module>../UserCommerceJavaLibraryPonyM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryPonyM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryPonyM</module>
+        <module>../BlisketBaseJavaLibraryPonyM</module>
+
+        <module>../logging/LoggingGAEAllPonyM</module>
+        <module>../BlisketJavaLibraryPonyM</module>
+        
+    </modules>
+
+</project>
+

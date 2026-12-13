@@ -1,0 +1,72 @@
+// Generated Code Do Not Modify
+
+//@class JcTempHorizontalItemIndexDx class Jzjcztempzhoriz0ontalzitemzindexzdx
+//@t c"jclass"(a"JcTempHorizontalItemIndexDx"a"JcItemIndexDx"[][c"="(a"f_scrollCurrentSelectionForm"a"null")][]a"org.allbinary.graphics.form"a"class")
+//@t c"jmethod"(a"JcTempHorizontalItemIndexDx"a"s"a"jclinit"[][a"nop"c"do"(c"scall"(a"JcItemIndexDx"a"jclinit"[]))])
+//@t c"jmethod"(a"JcTempHorizontalItemIndexDx"a"s"a"jnew"[a"l_scrollCurrentSelectionForm"][c"ret"(c"alloc"(a"JcTempHorizontalItemIndexDx"a"jinit_JcTempHorizontalItemIndexDx"[a"l_scrollCurrentSelectionForm"]a"false"))])
+//@t c"jmethod"(a"JcTempHorizontalItemIndexDx"a"i"a"jinit_JcTempHorizontalItemIndexDx"[a"l_scrollCurrentSelectionForm"][a"nop"c"do"(c"nv"(a"this"a"JcItemIndexDx"a"jinit_JcItemIndexDx"[]))c"set"(c"fld"(a"this"a"f_scrollCurrentSelectionForm")a"l_scrollCurrentSelectionForm")])
+//@t c"jmethod"(a"JcTempHorizontalItemIndexDx"a"i"a"jm_getDx"[a"l_index"a"l_item"a"l_dx"a"l_dy"][a"nop"c"if"(c"any"([c"and"(c"ne"(a"l_item"a"null")c"not"(c"inst"(a"l_item"a"JcABCustomItem")))])[c"ret"(c"sup"(a"this"a"JcItemIndexDx"a"jm_getDx"[a"l_index"a"l_item"a"l_dx"a"l_dy"]))][])c"ret"(c"send"(c"fld"(a"this"a"f_scrollCurrentSelectionForm")a"jm_getXTempHorizontalForm"[a"l_index"a"l_item"a"l_dx"a"l_dy"]))])
+//@sel 1xjinit_0_jc_temp_horizontal_item_index_dx jinit_JcTempHorizontalItemIndexDx 1
+//@sel 4xjm_0get_dx jm_getDx 4
+//@fld f_0scroll_current_selection_form f_scrollCurrentSelectionForm
+//@ms s0xjclinit jclinit/0
+//@ms s1xjnew jnew/1
+//@mi i1xjinit_0_jc_temp_horizontal_item_index_dx jinit_JcTempHorizontalItemIndexDx/1
+//@mi i4xjm_0get_dx jm_getDx/4
+primitive Jzjcztempzhoriz0ontalzitemzindexzdx is JKlass
+  fun jd(c: JC): JDesc ? => c.dn("JcTempHorizontalItemIndexDx")?
+  fun has(d: JDesc box, s: U32): Bool =>
+    match s
+    | JSel.n1xjinit_0_jc_temp_horizontal_item_index_dx() => true
+    | JSel.n4xjm_0get_dx() => true
+    else false end
+  fun disp(c: JC, d: JDesc, s: U32, t: JV, a: Array[JV]): JV ? =>
+    match s
+    | JSel.n1xjinit_0_jc_temp_horizontal_item_index_dx() => i1xjinit_0_jc_temp_horizontal_item_index_dx(c, t, a(0)?)?
+    | JSel.n4xjm_0get_dx() => i4xjm_0get_dx(c, t, a(0)?, a(1)?, a(2)?, a(3)?)?
+    else JR.nomethod(c, t, s)? end
+  fun clinit(c: JC, d: JDesc): JV ? => s0xjclinit(c)?
+  fun scall(c: JC, d: JDesc, m: String, a: Array[JV]): JV ? =>
+    match m
+    | "jclinit/0" => s0xjclinit(c)?
+    | "jnew/1" => s1xjnew(c, a(0)?)?
+    else JR.nostatic(c, d, m)? end
+  fun icall(c: JC, d: JDesc, m: String, t: JV, a: Array[JV]): JV ? =>
+    match m
+    | "jinit_JcTempHorizontalItemIndexDx/1" => i1xjinit_0_jc_temp_horizontal_item_index_dx(c, t, a(0)?)?
+    | "jm_getDx/4" => i4xjm_0get_dx(c, t, a(0)?, a(1)?, a(2)?, a(3)?)?
+    else JR.nostatic(c, d, m)? end
+  fun newi(c: JC, d: JDesc): JV ? => JR.nonew(c)?
+  fun s0xjclinit(c: JC): JV ? =>
+    c.chk()?
+    let jcd = jd(c)?
+    if not jcd.ci then
+      jcd.ci = true
+      Jzjczitemzindexzdx.s0xjclinit(c)?
+      None
+    end
+    c.n
+  fun s1xjnew(c: JC, a1: JV): JV ? =>
+    c.chk()?
+    var vl_0scroll_current_selection_form: JV = a1
+    s0xjclinit(c)?
+    if true then return (let jo1 = vl_0scroll_current_selection_form; Jzjcztempzhoriz0ontalzitemzindexzdx.s0xjclinit(c)?; let jo2 = JR.alloc(c, Jzjcztempzhoriz0ontalzitemzindexzdx.jd(c)?, false)?; Jzjcztempzhoriz0ontalzitemzindexzdx.i1xjinit_0_jc_temp_horizontal_item_index_dx(c, jo2, jo1)?; jo2) end
+    c.n
+  fun i1xjinit_0_jc_temp_horizontal_item_index_dx(c: JC, jt: JV, a1: JV): JV ? =>
+    c.chk()?
+    var vl_0scroll_current_selection_form: JV = a1
+    Jzjczitemzindexzdx.i0xjinit_0_jc_item_index_dx(c, jt)?
+    JR.setf(c, jt, JFld.ff_0scroll_current_selection_form(), vl_0scroll_current_selection_form)?
+    c.n
+  fun i4xjm_0get_dx(c: JC, jt: JV, a1: JV, a2: JV, a3: JV, a4: JV): JV ? =>
+    c.chk()?
+    var vl_0index: JV = a1
+    var vl_0item: JV = a2
+    var vl_0dx: JV = a3
+    var vl_0dy: JV = a4
+    if ((not JR.jeq(c, vl_0item, c.n)?) and (not JR.inst(c, vl_0item, "JcABCustomItem")?)) then
+      if true then return JR.supsend(c, jt, Jzjczitemzindexzdx.jd(c)?, JSel.n4xjm_0get_dx(), [as JV: vl_0index; vl_0item; vl_0dx; vl_0dy])? end
+    end
+    if true then return JSel.z4xjm_0get_x_temp_horizontal_form(c, JR.getf(c, jt, JFld.ff_0scroll_current_selection_form())?, vl_0index, vl_0item, vl_0dx, vl_0dy)? end
+    c.n
+
